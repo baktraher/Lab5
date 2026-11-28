@@ -42,6 +42,7 @@ int main()
 
     do
     {
+        printf("hello world\n");
         printf("\n");
         printf("\n");
         printf("Выберите нужную вам операцию:\n");
