@@ -45,7 +45,9 @@ int main()
         printf("hello world\n");
         printf("\n");
         printf("\n");
+
         printf("Выберите нужную вам операцию:\n");
+        printf("helloworld\n");
         printf("1: Вывести числа от 1 до 10\n");
         printf("2: Вывести числа от 10 до 1\n");
         printf("3: Вывести 5 первых нечетных чисел начиная с 1\n");
